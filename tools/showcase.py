@@ -200,7 +200,7 @@ def fitted(shrunk):
 
 def strokes():
     """The letter 大 as it is taken apart: three strokes, each with the line that the brush follows."""
-    data = json.loads((ROOT / "tools/font/strokes.json").read_text(encoding="utf-8"))["大"]
+    data = json.loads((ROOT / "sources/strokes.json").read_text(encoding="utf-8"))["大"]
     p = Picture(960, 268)
     scale = .24
 

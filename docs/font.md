@@ -1,16 +1,16 @@
-# The font
+# Tour of the font
 
 [中文](font.zh-CN.md)
 
 ![Four large characters in the red squares of a copybook](images/font/copybook.svg)
 
-Every character the plugin writes comes from Jianzipu Kai, a font made for this project. It is a brush Kaiti, laid out like the jianzipu in printed guqin books. The pictures here are drawn from the font file and are all SVGs, so you can open one and zoom in on the brush ends.
+Jianzipu Kai is a brush Kaiti, laid out like the jianzipu in printed guqin books. Except for one from MuseScore, the pictures here are SVGs drawn from the font file, so you can open one and zoom in on the brush ends.
 
 The four characters above are 挑 on string 6 with the left thumb at hui 7.9, 抹勾 on string 5 with the ring finger at hui 10, a pinch of strings 7 and 6, and 历 across strings 7 and 6.
 
 ## A page of music
 
-These are the first ten bars of *Jiu Kuang* (酒狂), in columns from right to left like an old handbook. The [README](../README.md#demo) has the same opening under a staff in MuseScore.
+These are the first ten bars of *Jiu Kuang* (酒狂), in columns from right to left like an old handbook. The [MuseScore plugin](https://github.com/Brinsleym/jianzipu-musescore4-plugin#demo) shows the same opening under a staff.
 
 ![Six full columns of jianzipu and a shorter one on cream paper, read from right to left, ending with the sign for a repeat](images/font/jiu-kuang.svg)
 
@@ -38,6 +38,10 @@ These stand between the notes, such as 吟, 猱 and 撞. The last one is 从「�
 
 ![The seventeen signs that stand alone, and the sign for a repeat](images/font/signs.svg)
 
+Bars 9 to 12 of *Jiu Kuang*, exported from MuseScore, show the small signs in use. 「 stands before the first character. The small circle 。 ends a phrase, and 从「再作 follows it.
+
+![Four bars of staff notation with jianzipu below, with a corner sign, small circles, a stacked repeat sign and slides](images/font/marks-in-jiukuang.png)
+
 ## How a character is made
 
 Most characters are two drawings, one for the finger and its position and one for the technique with its string. A pinch usually has five. The font contains 3,957 drawings and picks the ones that fit together. The project's tests go through more than 430,000 characters to check that none of them is missing a part.
@@ -54,11 +58,11 @@ When a stroke has to fit a small space, only that line is stretched or shortened
 |:---:|:---:|
 | <img src="images/font/fitted.svg" width="400" alt="A pinch in which all strokes have a similar weight"> | <img src="images/font/shrunk.svg" width="400" alt="The same pinch with thinner strokes in the two numbers at the bottom"> |
 
-The [guide to the font's scripts](../tools/font/README.md) explains all the steps.
+The [guide to the scripts](../sources/README.md) explains all the steps.
 
 ## Sizes
 
-The numbers are points. Characters from the palette are 18 points.
+The numbers are points. The MuseScore plugin writes its characters in 18 points.
 
 ![The same line of characters in six sizes from 10 to 60 points](images/font/sizes.svg)
 
@@ -70,6 +74,6 @@ Latin letters, digits and punctuation are from [LXGW WenKai](https://github.com/
 
 ## Using it in other programs
 
-You can download [JianzipuKai.ttf](https://github.com/Brinsleym/jianzipu-musescore4-plugin/raw/main/plugin/Guqin/fonts/JianzipuKai.ttf) and use it without MuseScore, for example in a text about guqin music. It works in programs that support ligatures, and has been tried in LibreOffice Writer and in web pages in Chromium. There's no popup there, so you type a short spelling and the font turns it into a character. `\6t/da^7/9` becomes the first character on this page. The spellings are listed in [How it works](how-it-works.md#how-characters-are-stored).
+You can [download the font](../README.md#download) and use it without MuseScore, for example in a text about guqin music. It works in programs that support ligatures, and has been tried in LibreOffice Writer and in web pages in Chromium. There's no popup there, so you type a short spelling and the font turns it into a character. `\6t/da^7/9` becomes the first character on this page. The spellings are explained in the [README](../README.md#typing-a-character) and listed in the [character reference](characters.md).
 
-The font is under the [SIL Open Font License 1.1](../plugin/Guqin/fonts/OFL.txt). You can use it for free, also in scores and books that you sell. If you change the font and pass it on, it has to stay under the same license.
+The font is under the [SIL Open Font License 1.1](../OFL.txt). You can use it for free, also in scores and books that you sell. If you change the font and pass it on, it has to stay under the same license.

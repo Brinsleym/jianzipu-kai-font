@@ -1,17 +1,16 @@
 # SPDX-License-Identifier: GPL-3.0-only
-"""Draws the character images, writes docs/characters.md in English and Chinese, draws the pictures of docs/font.md
-and measures the glyphs of the popup.
+"""Draws the character images and the pictures of docs/font.md, and writes docs/characters.md in English and Chinese.
 
     pip install -r tools/requirements.txt
     python tools/build-images.py
 
-The names and explanations come from plugin/Guqin/jianzipu.js, their Chinese from
+The names, spellings and explanations come from tools/jianzipu.js, their Chinese from
 tools/zh-CN.json, the shapes from the font. An explanation without Chinese stops the script.
 """
 import json
 import subprocess
 
-from drawing import FONT, ROOT, outline
+from drawing import ROOT, outline
 from showcase import pictures
 
 IMAGES = ROOT / "docs/images/characters"
@@ -25,9 +24,7 @@ DATA = json.loads(subprocess.run(
         console.log(JSON.stringify({
             strokes: pick(J.STROKES), doubles: pick(J.DOUBLE_STROKES), pinches: pick(J.PINCHES),
             fingers: pick([J.OPEN, ...J.FINGERS, J.STAY]), tones: pick(J.TONES), slides: pick(J.SLIDES),
-            singles: pick(J.SINGLES), marks: J.MARKS, numerals: J.NUMERALS,
-            popup: [...new Set(["\\\\li", "||"].concat(["\\\\g", ...[1, 2, 3, 4, 5, 6, 7].map(i => "\\\\" + i)].map(t => t + "/da^7-s-z7"))
-                .flatMap(t => J.pages(t)).flatMap(p => p.items).map(i => i.glyph))] }))"""],
+            singles: pick(J.SINGLES), marks: J.MARKS, numerals: J.NUMERALS }))"""],
     cwd=ROOT, check=True, capture_output=True, encoding="utf-8").stdout)
 
 
@@ -80,18 +77,6 @@ def anatomy(say):
     return "".join(svg) + "</svg>\n"
 
 
-def ink():
-    """Where the font draws each glyph of the popup: Qt has no way to ask for it."""
-    lines = []
-    for text in DATA["popup"]:
-        left, top, right, bottom = outline(text)[1]
-        lines.append(f"    {json.dumps(text)}: [{left:.0f}, {-bottom:.0f}, {right:.0f}, {-top:.0f}]")
-    space = FONT.get_glyph_h_advance(FONT.get_nominal_glyph(ord(" ")))
-    return (".pragma library\n// SPDX-License-Identifier: GPL-3.0-only\n"
-            "// Written by tools/build-images.py: the ink of the popup's glyphs as [left, bottom, right, top], 1000 to the em\n\n"
-            f"var SPACE = {space}\n\nvar BOXES = {{\n" + ",\n".join(lines) + "\n}\n")
-
-
 def save(name, svg):
     (IMAGES / f"{name}.svg").write_text(svg, encoding="utf-8", newline="\n")
 
@@ -99,24 +84,24 @@ def save(name, svg):
 def reference(say, other):
     """The page with every character. `other` links to the page in the other language."""
     page = [f"# {say('Character reference')}", "", other, "",
-            "<!-- Written by tools/build-images.py. Change plugin/Guqin/jianzipu.js or tools/zh-CN.json instead. -->", "",
-            say("Everything the palette and the popup can write. Parts that never stand alone are shown on string 3 (三)."), ""]
+            "<!-- Written by tools/build-images.py. Change tools/jianzipu.js or tools/zh-CN.json instead. -->", "",
+            say("Everything the font can draw, with the spelling to type for it. Parts that never stand alone are shown on string 3 (三)."), ""]
 
     def table(title, note, rows):
         """rows: file name, spelling, name, meaning"""
         page.extend([f"## {say(title)}", "", say(note), "",
-                     f"| {say('Character')} | {say('Name')} | {say('Meaning')} |", "|:---:|---|---|"])
+                     f"| {say('Character')} | {say('Spelling')} | {say('Name')} | {say('Meaning')} |", "|:---:|---|---|---|"])
         for file, text, name, meaning in rows:
             save(file, tile(text))
-            name = named(name, say)
-            page.append(f'| <img src="images/characters/{file}.svg" width="48" height="48" alt="{name}"> | {name} | {say(meaning)} |')
+            name, typed = named(name, say), text.replace("|", "\\|")
+            page.append(f'| <img src="images/characters/{file}.svg" width="48" height="48" alt="{name}"> | `{typed}` | {name} | {say(meaning)} |')
         page.append("")
 
     def rows(kind, spell):
         return [(f"{kind}-{e['value'].replace('||', 'cuo').replace('|f', 'fancuo')}", spell(e["value"]), e["name"], e["hint"])
                 for e in DATA[kind]]
 
-    table("Strings", "The first row of the palette.",
+    table("Strings", "String 1 is the thickest.",
           [(f"string-{i}", f"\\{i}", DATA["numerals"][i], f"String {i}") for i in range(1, 8)])
     table("Right-hand techniques", "How the string is plucked.", rows("strokes", lambda v: "\\" + v))
     table("Combined techniques", "Two strokes in one character. They always need a string.",
@@ -156,10 +141,9 @@ def main():
     for name, svg in pictures().items():
         (FONT_IMAGES / f"{name}.svg").write_text(svg, encoding="utf-8", newline="\n")
 
-    # The project's logo: string 3, gou, thumb at hui 7.6
+    # The logo: string 3, gou, thumb at hui 7.6
     (ROOT / "docs/images/logo.svg").write_text(
         tile("\\3g/da^7/6", size=160, margin=26, paper="#2d2d30", ink="#f4f4f5", radius=32, border=False), encoding="utf-8", newline="\n")
-    (ROOT / "plugin/Guqin/ink.js").write_text(ink(), encoding="utf-8", newline="\n")
     print("ok:", len(list(IMAGES.glob("*.svg"))), "character images and", len(list(FONT_IMAGES.glob("*.svg"))), "pictures of the font")
 
 

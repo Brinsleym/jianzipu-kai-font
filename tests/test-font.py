@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-only
-"""Checks that the font draws everything the popup and the palette can write.
+"""Checks that the font draws every character that can be spelled, and that no part of a spelling shows as letters.
 
     pip install -r tools/requirements.txt
     python tests/test-font.py
@@ -11,7 +11,7 @@ from pathlib import Path
 import uharfbuzz as hb
 
 ROOT = Path(__file__).resolve().parent.parent
-FACE = hb.Face(hb.Blob.from_file_path(ROOT / "plugin/Guqin/fonts/JianzipuKai.ttf"))
+FACE = hb.Face(hb.Blob.from_file_path(ROOT / "fonts/JianzipuKai.ttf"))
 FONT = hb.Font(FACE)
 
 # Every choice for one string, then every part of a pinch with every stroke

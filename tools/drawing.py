@@ -5,7 +5,7 @@ from pathlib import Path
 import uharfbuzz as hb
 
 ROOT = Path(__file__).resolve().parent.parent
-FONT = hb.Font(hb.Face(hb.Blob.from_file_path(ROOT / "plugin/Guqin/fonts/JianzipuKai.ttf")))
+FONT = hb.Font(hb.Face(hb.Blob.from_file_path(ROOT / "fonts/JianzipuKai.ttf")))
 
 
 def shape(text):

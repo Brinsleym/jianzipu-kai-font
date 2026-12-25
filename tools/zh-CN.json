@@ -1,12 +1,13 @@
 {
     "Character reference": "减字一览",
-    "Everything the palette and the popup can write. Parts that never stand alone are shown on string 3 (三).": "面板和弹窗能写的字都在这里。不能单独出现的部件，都放在三弦上示范。",
+    "Everything the font can draw, with the spelling to type for it. Parts that never stand alone are shown on string 3 (三).": "字体能画的字都在这里，旁边是要输入的拼写。不能单独出现的部件，都放在三弦上示范。",
     "Character": "减字",
+    "Spelling": "拼写",
     "Name": "名称",
     "Meaning": "解释",
 
     "Strings": "弦",
-    "The first row of the palette.": "面板的第一行。",
+    "String 1 is the thickest.": "一弦最粗。",
     "String 1": "第一弦",
     "String 2": "第二弦",
     "String 3": "第三弦",

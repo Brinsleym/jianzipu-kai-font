@@ -1,16 +1,16 @@
-# 字体
+# 字体介绍
 
 [English](font.md)
 
 ![红色米字格里的四个大字](images/font/copybook.svg)
 
-插件写出来的减字都出自 Jianzipu Kai，这是专门为这个项目做的字体。笔画是毛笔楷体，部件的摆法参照印刷的琴谱。这一页的图都是从字体文件里直接画出来的 SVG，可以单独打开，放大了看起笔和收笔。
+Jianzipu Kai 的笔画是毛笔楷体，部件的摆法参照印刷的琴谱。除了一张从 MuseScore 导出的，这一页的图都是从字体文件里直接画出来的 SVG，可以单独打开，放大了看起笔和收笔。
 
 上面四个字依次是：大指按七徽九分，挑六弦；名指按十徽，抹勾五弦；七弦和六弦的撮；从七弦历到六弦。
 
 ## 一页琴谱
 
-《酒狂》的前十小节，照老琴谱的样子从右往左竖排。同一段音乐配上五线谱、在 MuseScore 里的样子，见[首页](../README.zh-CN.md#示例)。
+《酒狂》的前十小节，照老琴谱的样子从右往左竖排。同一段音乐配上五线谱、在 MuseScore 里的样子，见 [MuseScore 插件的首页](https://github.com/Brinsleym/jianzipu-musescore4-plugin/blob/main/README.zh-CN.md#示例)。
 
 ![米黄色纸上从右往左竖排的减字，六列写满，第七列较短，最后是反复符号](images/font/jiu-kuang.svg)
 
@@ -38,6 +38,10 @@
 
 ![十七个单独成字的符号，和一个反复符号](images/font/signs.svg)
 
+下面是从 MuseScore 导出的《酒狂》第 9 到 12 小节，可以看到这些小符号在谱子里的样子。第一个字前面是“「”，小圈“。”表示一句结束，后面跟着“从「再作”。
+
+![四小节五线谱，下面是减字，有反复起点、小圈、竖排的反复符号和上](images/font/marks-in-jiukuang.png)
+
 ## 一个字是怎么拼成的
 
 大多数减字由两个图块拼成，上面是左手指和徽位，下面是指法和弦数。撮一般有五个图块。字体里一共有 3,957 个图块，写字的时候由字体自己挑出合适的来拼。项目的测试会检查四十三万多个减字，确认没有哪个缺了部件。
@@ -54,11 +58,11 @@
 |:---:|:---:|
 | <img src="images/font/fitted.svg" width="400" alt="各部分笔画粗细相近的撮"> | <img src="images/font/shrunk.svg" width="400" alt="同一个撮，下面两个弦数的笔画偏细"> |
 
-完整的步骤见[字体脚本说明](../tools/font/README.zh-CN.md)。
+完整的步骤见[脚本说明](../sources/README.zh-CN.md)。
 
 ## 字号
 
-左边的数字是字号，单位是磅。从面板拖出来的减字是 18 磅。
+左边的数字是字号，单位是磅。MuseScore 插件写的减字是 18 磅。
 
 ![同一行减字，从 10 磅到 60 磅六种字号](images/font/sizes.svg)
 
@@ -70,6 +74,6 @@
 
 ## 在别的软件里用
 
-不用 MuseScore 也能用这个字体，比如写琴学文章的时候。下载 [JianzipuKai.ttf](https://github.com/Brinsleym/jianzipu-musescore4-plugin/raw/main/plugin/Guqin/fonts/JianzipuKai.ttf) 装上就行，软件要支持连字（ligature）。目前在 LibreOffice Writer 和 Chromium 的网页里试过，都能正常显示。别的软件里没有弹窗，要自己输入一小段拼写，字体会把它变成减字。比如输入 `\6t/da^7/9`，出来的就是本页的第一个字。拼写规则见[实现原理](how-it-works.zh-CN.md#减字怎么保存)。
+不用 MuseScore 也能用这个字体，比如写琴学文章的时候。[下载字体](../README.zh-CN.md#下载)装上就行，软件要支持连字（ligature）。目前在 LibreOffice Writer 和 Chromium 的网页里试过，都能正常显示。别的软件里没有弹窗，要自己输入一小段拼写，字体会把它变成减字。比如输入 `\6t/da^7/9`，出来的就是本页的第一个字。拼写规则见[首页](../README.zh-CN.md#怎么输入)，全部拼写见[减字一览](characters.zh-CN.md)。
 
-字体采用 [SIL 开放字体许可证 1.1](../plugin/Guqin/fonts/OFL.txt)，可以免费使用，用在要出售的乐谱和书里也可以。如果修改了字体再分发，仍然要用同一个许可证。
+字体采用 [SIL 开放字体许可证 1.1](../OFL.txt)，可以免费使用，用在要出售的乐谱和书里也可以。如果修改了字体再分发，仍然要用同一个许可证。
