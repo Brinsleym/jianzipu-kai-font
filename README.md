@@ -16,7 +16,7 @@
 
 ![Four large characters in the red squares of a copybook](docs/images/font/copybook.svg)
 
-Type `\6t/da^7/9` in this font and the first character above appears: 挑 on string 6, with the left thumb at hui 7.9. The font puts every character together from its parts while you type. The tests go through more than 430,000 of them.
+Type `\6t/da^7/9` in this font and the first character above appears: 挑 on string 6, with the left thumb at hui 7.9. The font puts every character together from its parts while you type. The tests go through more than a million of them.
 
 Jianzipu Kai was made for [Jianzipu Notation](https://github.com/Brinsleym/jianzipu-musescore4-plugin), a plugin for MuseScore Studio 4. If you want to write scores, get the plugin. It installs the font, and you choose the characters in a popup without typing any spellings.
 
@@ -49,6 +49,8 @@ A spelling starts with a backslash, the string and the technique. The left hand 
 | `\6g\|\|\1` | Strings 6 and 1 pinched together |
 | `\yin` | The sign 吟 |
 | `\qia/mi^10` | 掐起 while the ring finger holds hui 10 |
+| `\3g/gui^5/6` | The bent ring finger, 跪, at hui 5.6 |
+| `\s-z7-9` | A slide on its own, up to hui 7.9. `\s/ch-z7-9` has 绰 above it |
 | `[\3g.]` | 「 before a character, 。 and 从「再作 after it. Each can also stand alone |
 
 The [character reference](docs/characters.md) lists the spelling of every string, technique, finger and sign.
@@ -59,7 +61,7 @@ The [character reference](docs/characters.md) lists the spelling of every string
 
 These are the first ten bars of *Jiu Kuang* (酒狂), in columns from right to left like an old handbook. The [tour of the font](docs/font.md) has more pictures, from single brush strokes to the fullest pinches.
 
-![Six full columns of jianzipu and a shorter one on cream paper, read from right to left, ending with the sign for a repeat](docs/images/font/jiu-kuang.svg)
+![Seven columns of jianzipu on cream paper, read from right to left, ending with the sign for a repeat](docs/images/font/jiu-kuang.svg)
 
 ## Changing the font
 
@@ -69,8 +71,7 @@ Jianzipu Kai looked different at first. That version was never released, and is 
 
 ## Known limits
 
-- 拂, 长锁, 急锁 and 蠲 aren't included yet.
-- 四 is still rather flat under 抹挑 and 抹勾.
+- 滚 and 短锁 aren't included yet.
 
 If a character is wrong or missing, please [open an issue](https://github.com/Brinsleym/jianzipu-kai-font/issues/new). A photo or scan of the printed notation helps a lot.
 

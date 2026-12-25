@@ -16,7 +16,7 @@
 
 ![红色米字格里的四个大字](docs/images/font/copybook.svg)
 
-用这个字体输入 `\6t/da^7/9`，出来的就是上面第一个字：大指按七徽九分，挑六弦。每个减字都是输入时由字体用部件现拼的，项目的测试会检查四十三万多个。
+用这个字体输入 `\6t/da^7/9`，出来的就是上面第一个字：大指按七徽九分，挑六弦。每个减字都是输入时由字体用部件现拼的，项目的测试会检查一百多万个。
 
 Jianzipu Kai 是为 MuseScore Studio 4 的插件 [Jianzipu Notation](https://github.com/Brinsleym/jianzipu-musescore4-plugin) 做的。想打谱的话，直接装插件就行，它会把字体一起装好，减字在弹窗里选，不用输入拼写。
 
@@ -49,6 +49,8 @@ Jianzipu Kai 是为 MuseScore Studio 4 的插件 [Jianzipu Notation](https://git
 | `\6g\|\|\1` | 六弦和一弦的撮 |
 | `\yin` | 单独的吟 |
 | `\qia/mi^10` | 名指按十徽时的掐起 |
+| `\3g/gui^5/6` | 跪指按在五徽六分 |
+| `\s-z7-9` | 单独的走音，上到七徽九分。`\s/ch-z7-9` 上面加绰 |
 | `[\3g.]` | 减字前面有“「”，后面有“。”和“从「再作”，这三个也都可以单独用 |
 
 每根弦、每种指法、每个手指和符号的拼写，都列在[减字一览](docs/characters.zh-CN.md)里。
@@ -59,7 +61,7 @@ Jianzipu Kai 是为 MuseScore Studio 4 的插件 [Jianzipu Notation](https://git
 
 《酒狂》的前十小节，照老琴谱的样子从右往左竖排。[字体介绍](docs/font.zh-CN.md)里还有更多图，从单独一笔到写得最满的撮都有。
 
-![米黄色纸上从右往左竖排的减字，六列写满，第七列较短，最后是反复符号](docs/images/font/jiu-kuang.svg)
+![米黄色纸上从右往左竖排的减字，一共七列，最后是反复符号](docs/images/font/jiu-kuang.svg)
 
 ## 修改字体
 
@@ -69,8 +71,7 @@ Jianzipu Kai 最初不是现在这个样子。那个版本没有发布过，[连
 
 ## 已知限制
 
-- 还没有拂、长锁、急锁和蠲。
-- 抹挑和抹勾下面的四还是偏扁。
+- 还没有滚和短锁。
 
 发现哪个字写错了、漏了，请[提一个 issue](https://github.com/Brinsleym/jianzipu-kai-font/issues/new)。能附上原谱的照片或扫描件最好。
 

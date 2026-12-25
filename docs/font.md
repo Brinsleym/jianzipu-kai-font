@@ -12,19 +12,25 @@ The four characters above are 挑 on string 6 with the left thumb at hui 7.9, �
 
 These are the first ten bars of *Jiu Kuang* (酒狂), in columns from right to left like an old handbook. The [MuseScore plugin](https://github.com/Brinsleym/jianzipu-musescore4-plugin#demo) shows the same opening under a staff.
 
-![Six full columns of jianzipu and a shorter one on cream paper, read from right to left, ending with the sign for a repeat](images/font/jiu-kuang.svg)
+![Seven columns of jianzipu on cream paper, read from right to left, ending with the sign for a repeat](images/font/jiu-kuang.svg)
 
 ## Strings and techniques
 
-勾, 挑, 抹, 剔, 擘, 托, 打 and 摘 run across the top, and the seven strings down the side. All 56 combinations have a drawing of their own, so the number can use whatever room the technique leaves. 四 is narrow beside the hook of 打 and wide under 抹.
+勾, 挑, 抹, 剔, 擘, 托, 打 and 摘 run across the top, and the seven strings down the side. All 56 combinations have a drawing of their own, so the number can use whatever room the technique leaves. 四 is tall beside the hook of 打 and flat inside 剔.
 
 ![A table of the eight right-hand techniques with each of the seven strings](images/font/strings-and-techniques.svg)
 
+## Several sounds
+
+拂, 蠲, 长锁 and 急锁 each stand for several sounds. They are in the first four rows, again with the seven strings. The last row has 拂 from string 1 to string 3, 蠲 on two strings, 长锁 and 急锁 under a position and as small signs, and the sign 至 with a string.
+
+![拂, 蠲, 长锁 and 急锁 with each of the seven strings, and seven longer forms](images/font/series.svg)
+
 ## Fingers and positions
 
-大 is the left thumb, 亻 the index finger, 中 the middle finger and 夕 the ring finger. The upper four rows go from hui 1 to hui 13. The lower four add tenths: 六 (6), 三 (3), 半 (a half) and 八 (8).
+大 is the left thumb, 亻 the index finger, 中 the middle finger and 夕 the ring finger. ⻊ is 跪, the ring finger bent so that the back of its last joint presses the string. The upper five rows go from hui 1 to hui 13. The lower five add tenths: 六 (6), 三 (3), 半 (a half), 八 (8) and 四 (4).
 
-![The four left-hand fingers with hui 1 to 13, first alone and then with tenths](images/font/positions.svg)
+![The five left-hand fingers with hui 1 to 13, first alone and then with tenths](images/font/positions.svg)
 
 ## Pinches
 
@@ -34,21 +40,21 @@ A pinch is only a little wider than a single character, but it can hold two stri
 
 ## Signs
 
-These stand between the notes, such as 吟, 猱 and 撞. The last one is 从「再作, which sends the player back to the 「. Their names and meanings are in the [character reference](characters.md#signs-of-their-own).
+These stand between the notes, such as 吟, 猱 and 撞. After them come three slides on their own, 上七九, 下十 and 绰上五九, which stand under the note that the slide reaches. The last one is 从「再作, which sends the player back to the 「. Their names and meanings are in the [character reference](characters.md#signs-of-their-own).
 
-![The seventeen signs that stand alone, and the sign for a repeat](images/font/signs.svg)
+![The eighteen signs that stand alone, three slides, and the sign for a repeat](images/font/signs.svg)
 
-Bars 9 to 12 of *Jiu Kuang*, exported from MuseScore, show the small signs in use. 「 stands before the first character. The small circle 。 ends a phrase, and 从「再作 follows it.
+Bars 9 to 12 of *Jiu Kuang*, exported from MuseScore, show the small signs in use. 「 stands before the first character. The small circle 。 ends a phrase, and 从「再作 follows it. In the last two bars 上七九 and 上七 stand under the notes that the slides reach.
 
-![Four bars of staff notation with jianzipu below, with a corner sign, small circles, a stacked repeat sign and slides](images/font/marks-in-jiukuang.png)
+![Four bars of staff notation with jianzipu below, with a corner sign, small circles, a stacked repeat sign and two slides on their own](images/font/marks-in-jiukuang.png)
 
 ## How a character is made
 
-Most characters are two drawings, one for the finger and its position and one for the technique with its string. A pinch usually has five. The font contains 3,957 drawings and picks the ones that fit together. The project's tests go through more than 430,000 characters to check that none of them is missing a part.
+Most characters are two drawings, one for the finger and its position and one for the technique with its string. A pinch usually has five. The font contains 5,202 drawings and picks the ones that fit together. The project's tests go through more than a million characters to check that none of them is missing a part.
 
 ![The upper and the lower drawing of one character, the two together, and a pinch with its five drawings in different colours](images/font/assembled.svg)
 
-The strokes are from TW-Kai, a Kaiti font published by Taiwan's Ministry of Digital Affairs. 56 of its letters were taken apart into 195 single strokes, and each stroke was given a line that the brush follows, drawn in red below.
+The strokes are from TW-Kai, a Kaiti font published by Taiwan's Ministry of Digital Affairs. 62 of its letters were taken apart into 224 single strokes, and each stroke was given a line that the brush follows, drawn in red below.
 
 ![The three strokes of da, each with a red line along its middle, and the finished letter](images/font/strokes.svg)
 

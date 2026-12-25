@@ -40,7 +40,7 @@ python tests/test-font.py
 
 Both need [Node.js](https://nodejs.org), because the list of characters is in JavaScript. Commit the new pictures together with the font. CI fails if they are out of date.
 
-The scripts always give the same font on the same system. Built on Linux, 8 of its 6,198 glyphs have one outline point more or fewer than in the released file, which was built on Windows. That comes from rounding and can't be seen.
+The scripts always give the same font on the same system. Built on Linux, a few of its 8,457 glyphs may have one outline point more or fewer than in the released file, which was built on Windows. That comes from rounding and can't be seen.
 
 ## Check a change
 
@@ -50,8 +50,8 @@ Look at every change large and at the size of a score. A stroke that looks fine 
 
 ## How it works
 
-1. **Where things go.** `shapes.py` arranges the parts of all 3,957 drawings, using `jz.py`, `bot.py`, `left.py` and `full.py`. `record.py` keeps the result, one box and one weight for each part, in `layout.json`. Run it only to change the arrangement.
-2. **Single strokes.** `strokes.py` takes 56 letters of TW-Kai apart into 195 strokes, along lines set by hand. `tracing.py` finds the centre line of each stroke and saves both in `strokes.json`. Run it only to add a letter or to change how one is taken apart. `python strokes.py strokes.png` draws all strokes in colour, to see where the cuts are.
+1. **Where things go.** `shapes.py` arranges the parts of all 5,202 drawings, using `jz.py`, `bot.py`, `left.py` and `full.py`. `record.py` keeps the result, one box and one weight for each part, in `layout.json`. Run it only to change the arrangement.
+2. **Single strokes.** `strokes.py` takes 62 letters of TW-Kai apart into 224 strokes, along lines set by hand. `tracing.py` finds the centre line of each stroke and saves both in `strokes.json`. Run it only to add a letter or to change how one is taken apart. `python strokes.py strokes.png` draws all strokes in colour, to see where the cuts are.
 3. **Fitting.** `brush.py` stretches the centre lines until the letter fills its box. The mark of the brush around them is scaled to the weight and turned with the line, but never stretched, so entries, shoulders, hooks and tapers keep their form.
 4. **Special forms.** `layout.py` says which strokes make up each letter (`RECIPE`) and gives some of them a new course (`BEND`), such as the frame of 勹 for each height.
 5. **From a spelling to a character.** `compile.py` writes the glyphs and the ligature rules. The next section says what the rules do.

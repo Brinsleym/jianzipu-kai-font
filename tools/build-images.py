@@ -22,7 +22,7 @@ DATA = json.loads(subprocess.run(
         const J = require("./tools/jianzipu-node.js")
         const pick = list => list.map(e => ({ value: e.value, name: e.name, hint: e.hint }))
         console.log(JSON.stringify({
-            strokes: pick(J.STROKES), doubles: pick(J.DOUBLE_STROKES), pinches: pick(J.PINCHES),
+            strokes: pick(J.STROKES), doubles: pick(J.DOUBLE_STROKES), series: pick(J.SERIES), pinches: pick(J.PINCHES),
             fingers: pick([J.OPEN, ...J.FINGERS, J.STAY]), tones: pick(J.TONES), slides: pick(J.SLIDES),
             singles: pick(J.SINGLES), marks: J.MARKS, numerals: J.NUMERALS }))"""],
     cwd=ROOT, check=True, capture_output=True, encoding="utf-8").stdout)
@@ -106,6 +106,11 @@ def reference(say, other):
     table("Right-hand techniques", "How the string is plucked.", rows("strokes", lambda v: "\\" + v))
     table("Combined techniques", "Two strokes in one character. They always need a string.",
           rows("doubles", lambda v: "\\3" + v))
+    table("Several sounds", "A run or a figure in one character.",
+          rows("series", lambda v: "\\3" + v)
+          + [("series-f-to", "\\1f/s-zhi-3", "散拂一至三", "拂 from string 1 to string 3, all open"),
+             ("series-j-two", "\\2j-3/s", "散蠲二三", "蠲 on strings 2 and 3, both open"),
+             ("series-csuo-small", "\\csuo", "长锁", "Without a string it is a small sign")])
     table("Pinches", "Two strings at once, here 6 and 1.", rows("pinches", lambda v: "\\6g" + v + "\\1"))
     table("Left hand", "Which finger stops the string, or none.", rows("fingers", lambda v: "\\3g/" + v))
     table("Positions",
@@ -119,7 +124,9 @@ def reference(say, other):
           + [("slides-to", "\\3g/da^9-s-z7-6", "上七六", "Slide up to hui 7 and 6 tenths")])
     table("Signs of their own", "Left-hand ornaments and other signs that stand between the notes.",
           rows("singles", lambda v: "\\" + v)
-          + [("singles-qia-at", "\\qia/mi^10", "名十掐起", "掐起 while the left ring finger holds hui 10")])
+          + [("singles-qia-at", "\\qia/mi^10", "名十掐起", "掐起 while the left ring finger holds hui 10"),
+             ("singles-s-to", "\\s-z7-9", "上七九", "Slide up to hui 7 and 9 tenths"),
+             ("singles-s-ch", "\\s/ch-z5-9", "绰上五九", "The same to hui 5 and 9 tenths, with 绰 above")])
     table("Repeats and phrases", "They stand beside a character, here string 3, or alone.",
           [(f"marks-{e['value']}", {"start": "[\\3g", "stop": "\\3g.", "end": "\\3g]"}[e["value"]], e["name"], e["hint"])
            for e in DATA["marks"]])
