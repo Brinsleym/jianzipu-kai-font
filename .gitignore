@@ -1,0 +1,8 @@
+__pycache__/
+.venv/
+*.bak
+*.pickle
+rules.fea
+nudge.json
+src/
+/sources/*.ttf
