@@ -44,6 +44,7 @@ Two strokes in one character. They always need a string.
 | <img src="images/characters/doubles-mt.svg" width="48" height="48" alt="抹挑 mo tiao"> | `\3mt` | 抹挑 mo tiao | Index finger, inward then outward |
 | <img src="images/characters/doubles-mg.svg" width="48" height="48" alt="抹勾 mo gou"> | `\3mg` | 抹勾 mo gou | Index finger inward, then middle finger inward |
 | <img src="images/characters/doubles-gi.svg" width="48" height="48" alt="勾剔 gou ti"> | `\3gi` | 勾剔 gou ti | Middle finger, inward then outward |
+| <img src="images/characters/doubles-dz.svg" width="48" height="48" alt="打摘 da zhai"> | `\3dz` | 打摘 da zhai | Ring finger, inward then outward |
 
 ## Several sounds
 
@@ -79,6 +80,7 @@ Which finger stops the string, or none.
 | <img src="images/characters/fingers-sh.svg" width="48" height="48" alt="食 shi"> | `\3g/sh` | 食 shi | Left index finger |
 | <img src="images/characters/fingers-zh.svg" width="48" height="48" alt="中 zhong"> | `\3g/zh` | 中 zhong | Left middle finger |
 | <img src="images/characters/fingers-mi.svg" width="48" height="48" alt="名 ming"> | `\3g/mi` | 名 ming | Left ring finger |
+| <img src="images/characters/fingers-gui.svg" width="48" height="48" alt="跪 gui"> | `\3g/gui` | 跪 gui | Left ring finger, bent, pressing with the back of its last joint |
 | <img src="images/characters/fingers-jiu.svg" width="48" height="48" alt="就 jiu"> | `\3g/jiu` | 就 jiu | Stay at the same position |
 
 ## Positions
@@ -124,6 +126,8 @@ Left-hand ornaments and other signs that stand between the notes.
 | <img src="images/characters/singles-dou.svg" width="48" height="48" alt="逗 dou"> | `\dou` | 逗 dou | Quick slide up and back as the note is plucked |
 | <img src="images/characters/singles-jin.svg" width="48" height="48" alt="进 jin"> | `\jin` | 进 jin | Slide up to the next position |
 | <img src="images/characters/singles-tui.svg" width="48" height="48" alt="退 tui"> | `\tui` | 退 tui | Slide down to the next position |
+| <img src="images/characters/singles-s.svg" width="48" height="48" alt="上 shang"> | `\s` | 上 shang | Slide up, under the note that it reaches |
+| <img src="images/characters/singles-x.svg" width="48" height="48" alt="下 xia"> | `\x` | 下 xia | Slide down, under the note that it reaches |
 | <img src="images/characters/singles-fu.svg" width="48" height="48" alt="复 fu"> | `\fu` | 复 fu | Return to the previous position |
 | <img src="images/characters/singles-tan.svg" width="48" height="48" alt="淌 tang"> | `\tan` | 淌 tang | Slow slide down |
 | <img src="images/characters/singles-tuo.svg" width="48" height="48" alt="拖 tuo"> | `\tuo` | 拖 tuo | Drag the finger along the string |
@@ -137,6 +141,8 @@ Left-hand ornaments and other signs that stand between the notes.
 | <img src="images/characters/singles-tc3s.svg" width="48" height="48" alt="掐撮三声 qia cuo san sheng"> | `\tc3s` | 掐撮三声 qia cuo san sheng | Pinch and left-hand pluck, three sounds |
 | <img src="images/characters/singles-zhi.svg" width="48" height="48" alt="至 zhi"> | `\zhi` | 至 zhi | Up to this string, after 拂 |
 | <img src="images/characters/singles-qia-at.svg" width="48" height="48" alt="名十掐起"> | `\qia/mi^10` | 名十掐起 | 掐起 while the left ring finger holds hui 10 |
+| <img src="images/characters/singles-s-to.svg" width="48" height="48" alt="上七九"> | `\s-z7-9` | 上七九 | Slide up to hui 7 and 9 tenths |
+| <img src="images/characters/singles-s-ch.svg" width="48" height="48" alt="绰上五九"> | `\s/ch-z5-9` | 绰上五九 | The same to hui 5 and 9 tenths, with 绰 above |
 
 ## Repeats and phrases
 

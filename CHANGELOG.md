@@ -9,6 +9,9 @@ The version is the one written in the font file.
 - 拂 and 蠲, drawn with every string, position and tone, and in pinches. 拂 can name the string where it ends, as in `\1f/s-zhi-3`. 蠲 can have two strings, as in `\2j-3/s`.
 - 长锁 and 急锁. `\csuo` and `\jsuo` alone are small signs. With a string they fill the character, as in `\3csuo/da^9`.
 - 至 with a string, as in `\zhi-3`, to stand under a later note.
+- 打摘 with every string, as in `\5dz/mi^10`.
+- 跪, the bent ring finger, wherever 大, 食, 中 and 名 can stand, as in `\3g/gui^5/6`.
+- 上 and 下 on their own, to stand under the note that a slide reaches, as in `\s-z7-9`. With 绰 above it is `\s/ch-z7-9`.
 - 四 has more height under 抹挑 and 抹勾, and so have the other numbers there.
 
 All spellings of 1.000 still work. Apart from 抹挑 and 抹勾, their characters look the same.

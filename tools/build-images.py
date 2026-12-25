@@ -124,7 +124,9 @@ def reference(say, other):
           + [("slides-to", "\\3g/da^9-s-z7-6", "上七六", "Slide up to hui 7 and 6 tenths")])
     table("Signs of their own", "Left-hand ornaments and other signs that stand between the notes.",
           rows("singles", lambda v: "\\" + v)
-          + [("singles-qia-at", "\\qia/mi^10", "名十掐起", "掐起 while the left ring finger holds hui 10")])
+          + [("singles-qia-at", "\\qia/mi^10", "名十掐起", "掐起 while the left ring finger holds hui 10"),
+             ("singles-s-to", "\\s-z7-9", "上七九", "Slide up to hui 7 and 9 tenths"),
+             ("singles-s-ch", "\\s/ch-z5-9", "绰上五九", "The same to hui 5 and 9 tenths, with 绰 above")])
     table("Repeats and phrases", "They stand beside a character, here string 3, or alone.",
           [(f"marks-{e['value']}", {"start": "[\\3g", "stop": "\\3g.", "end": "\\3g]"}[e["value"]], e["name"], e["hint"])
            for e in DATA["marks"]])
