@@ -4,7 +4,7 @@
 
 The version is the one written in the font file.
 
-## 1.100 (not released yet)
+## 1.100 (2026-12-25)
 
 - 拂 and 蠲, drawn with every string, position and tone, and in pinches. 拂 can name the string where it ends, as in `\1f/s-zhi-3`. 蠲 can have two strings, as in `\2j-3/s`.
 - 长锁 and 急锁. `\csuo` and `\jsuo` alone are small signs. With a string they fill the character, as in `\3csuo/da^9`.
