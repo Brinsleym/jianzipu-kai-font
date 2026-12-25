@@ -16,7 +16,7 @@
 
 ![Four large characters in the red squares of a copybook](docs/images/font/copybook.svg)
 
-Type `\6t/da^7/9` in this font and the first character above appears: 挑 on string 6, with the left thumb at hui 7.9. The font puts every character together from its parts while you type. The tests go through more than 430,000 of them.
+Type `\6t/da^7/9` in this font and the first character above appears: 挑 on string 6, with the left thumb at hui 7.9. The font puts every character together from its parts while you type. The tests go through more than a million of them.
 
 Jianzipu Kai was made for [Jianzipu Notation](https://github.com/Brinsleym/jianzipu-musescore4-plugin), a plugin for MuseScore Studio 4. If you want to write scores, get the plugin. It installs the font, and you choose the characters in a popup without typing any spellings.
 
@@ -61,7 +61,7 @@ The [character reference](docs/characters.md) lists the spelling of every string
 
 These are the first ten bars of *Jiu Kuang* (酒狂), in columns from right to left like an old handbook. The [tour of the font](docs/font.md) has more pictures, from single brush strokes to the fullest pinches.
 
-![Six full columns of jianzipu and a shorter one on cream paper, read from right to left, ending with the sign for a repeat](docs/images/font/jiu-kuang.svg)
+![Seven columns of jianzipu on cream paper, read from right to left, ending with the sign for a repeat](docs/images/font/jiu-kuang.svg)
 
 ## Changing the font
 

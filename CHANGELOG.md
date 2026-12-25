@@ -13,8 +13,11 @@ The version is the one written in the font file.
 - 跪, the bent ring finger, wherever 大, 食, 中 and 名 can stand, as in `\3g/gui^5/6`.
 - 上 and 下 on their own, to stand under the note that a slide reaches, as in `\s-z7-9`. With 绰 above it is `\s/ch-z7-9`.
 - 四 has more height under 抹挑 and 抹勾, and so have the other numbers there.
+- The number under 抹 is taller, and both are narrower. The number inside 挑 is smaller and keeps clear of what is above it.
+- 散 is narrower, with a thinner level stroke.
+- In a pinch the left hand stands lower, clear of the bar, and the numbers beside it are a little smaller.
 
-All spellings of 1.000 still work. Apart from 抹挑 and 抹勾, their characters look the same.
+All spellings of 1.000 still work. Apart from these changes to 抹挑, 抹勾, 抹, 挑, 散 and pinches, their characters look the same.
 
 滚 and 短锁 are missing. 长锁, 急锁, 拂 with its last string and 蠲 on two strings can't be part of a pinch, and 长锁 and 急锁 can't have 绰 or 注.
 
