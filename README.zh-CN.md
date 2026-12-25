@@ -69,8 +69,7 @@ Jianzipu Kai 最初不是现在这个样子。那个版本没有发布过，[连
 
 ## 已知限制
 
-- 还没有拂、长锁、急锁和蠲。
-- 抹挑和抹勾下面的四还是偏扁。
+- 还没有滚和短锁。
 
 发现哪个字写错了、漏了，请[提一个 issue](https://github.com/Brinsleym/jianzipu-kai-font/issues/new)。能附上原谱的照片或扫描件最好。
 

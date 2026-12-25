@@ -69,8 +69,7 @@ Jianzipu Kai looked different at first. That version was never released, and is 
 
 ## Known limits
 
-- 拂, 长锁, 急锁 and 蠲 aren't included yet.
-- 四 is still rather flat under 抹挑 and 抹勾.
+- 滚 and 短锁 aren't included yet.
 
 If a character is wrong or missing, please [open an issue](https://github.com/Brinsleym/jianzipu-kai-font/issues/new). A photo or scan of the printed notation helps a lot.
 
